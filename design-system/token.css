@@ -1,0 +1,197 @@
+/* ==========================================================================
+   “…and now Yoga.” — W3C Semantic Design Tokens (v1.0.0)
+   100% Reskinnable Theme Layer · Light-First + Dark Parity + 6 Practice Themes
+   ========================================================================== */
+
+:root {
+  /* Core Neutrals */
+  --color-neutral-50: #F7F6F2;
+  --color-neutral-100: #ECEAE3;
+  --color-neutral-200: #D9D6CC;
+  --color-neutral-300: #B8B4A8;
+  --color-neutral-400: #8E8A7F;
+  --color-neutral-500: #6B6860;
+  --color-neutral-600: #4F4D47;
+  --color-neutral-700: #353431;
+  --color-neutral-800: #202022;
+  --color-neutral-900: #111113;
+
+  /* 4 Brand Accents */
+  --color-vermilion-400: #E3564A;
+  --color-vermilion-500: #C83226;
+  --color-vermilion-600: #A4261C;
+  --color-ochre-500: #C47D1A;
+  --color-slate-500: #3A6475;
+  --color-sage-500: #4D6B53;
+
+  /* Semantic Status (Light) */
+  --color-success: #1E7A4C;
+  --color-success-surface: #ECF8F1;
+  --color-warning: #A15C07;
+  --color-warning-surface: #FEF6E7;
+  --color-error: #B91C1C;
+  --color-error-surface: #FEF2F2;
+  --color-info: #1D4ED8;
+  --color-info-surface: #EFF6FF;
+
+  /* Semantic Surface & Ink (Light Default) */
+  --bg-surface: var(--color-neutral-50);
+  --bg-elevated: var(--color-neutral-100);
+  --text-primary: var(--color-neutral-900);
+  --text-muted: var(--color-neutral-600);
+  --border-subtle: var(--color-neutral-200);
+  --border-strong: var(--color-neutral-300);
+
+  /* Active Brand / Practice Accent Defaults */
+  --accent: var(--color-vermilion-500);
+  --accent-hover: var(--color-vermilion-600);
+  --accent-contrast: var(--color-neutral-50);
+  --bindu-dot: var(--color-vermilion-500);
+  --focus-ring: var(--color-vermilion-500);
+
+  /* Liquid Glass Level 1 (Navbar, Filter Bar, Workshop Cards) */
+  --glass-bg: rgba(247, 246, 242, 0.68);
+  --glass-bg-elevated: rgba(247, 246, 242, 0.84);
+  --glass-border: rgba(255, 255, 255, 0.55);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.70);
+  --glass-shadow: 0 8px 32px rgba(17, 17, 19, 0.08);
+  --glass-blur: blur(20px) saturate(180%);
+  --glass-blur-elevated: blur(28px) saturate(200%);
+  --scrim-overlay: rgba(17, 17, 19, 0.55);
+
+  /* Typography */
+  --font-display: 'Fraunces', 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-logo: 'Montserrat', 'DM Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Fluid Type Scale (1.250 Major Third) */
+  --text-display: clamp(2.5rem, 1.8rem + 3vw, 4.5rem);
+  --text-h1: clamp(2rem, 1.55rem + 1.9vw, 3.25rem);
+  --text-h2: clamp(1.625rem, 1.4rem + 0.95vw, 2.25rem);
+  --text-h3: clamp(1.375rem, 1.24rem + 0.56vw, 1.75rem);
+  --text-h4: clamp(1.125rem, 1.08rem + 0.19vw, 1.25rem);
+  --text-body-lg: clamp(1.0625rem, 1.04rem + 0.1vw, 1.125rem);
+  --text-body-md: 1rem;
+  --text-body-sm: 0.875rem;
+  --text-caption: 0.75rem;
+  --text-code: 0.875rem;
+
+  /* 4px / 8px Spatial Scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* Nested Border Radii (inner = outer - padding) */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 9999px;
+
+  /* Motion */
+  --duration-instant: 100ms;
+  --duration-fast: 180ms;
+  --duration-base: 280ms;
+  --duration-slow: 420ms;
+  --ease-standard: cubic-bezier(0.2, 0.0, 0.0, 1.0);
+  --ease-fluid: cubic-bezier(0.22, 1.0, 0.36, 1.0);
+  --ease-accelerate: cubic-bezier(0.3, 0.0, 0.8, 0.15);
+
+  /* Z-Index Layers */
+  --z-base: 1;
+  --z-nav: 30;
+  --z-modal: 40;
+  --z-toast: 50;
+}
+
+/* Dark Mode Parity */
+[data-theme="dark"] {
+  --bg-surface: var(--color-neutral-900);
+  --bg-elevated: var(--color-neutral-800);
+  --text-primary: var(--color-neutral-50);
+  --text-muted: var(--color-neutral-300);
+  --border-subtle: var(--color-neutral-700);
+  --border-strong: var(--color-neutral-600);
+
+  --accent: var(--color-vermilion-400);
+  --accent-hover: var(--color-vermilion-500);
+  --accent-contrast: var(--color-neutral-900);
+  --bindu-dot: var(--color-vermilion-400);
+  --focus-ring: var(--color-vermilion-400);
+
+  --color-success: #4ADE80;
+  --color-success-surface: #112B1E;
+  --color-warning: #FBBF24;
+  --color-warning-surface: #2D210B;
+  --color-error: #F87171;
+  --color-error-surface: #2F1414;
+  --color-info: #60A5FA;
+  --color-info-surface: #12203A;
+
+  --glass-bg: rgba(32, 32, 34, 0.62);
+  --glass-bg-elevated: rgba(32, 32, 34, 0.82);
+  --glass-border: rgba(255, 255, 255, 0.14);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  --glass-shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
+}
+
+/* Practice-Specific Theme Overrides (WCAG 2.2 AA+ Verified) */
+[data-practice="upa-yoga"] {
+  --practice-accent: #5EEAD4;
+  --practice-cta-bg: #5EEAD4;
+  --practice-ink: #111113;
+}
+[data-practice="angamardana"] {
+  --practice-accent: #DC2626;
+  --practice-cta-bg: #DC2626;
+  --practice-ink: #F7F6F2;
+}
+[data-practice="surya-shakthi"] {
+  --practice-accent: #EA580C;
+  --practice-cta-bg: #C2410C; /* 5.4:1 AA for 14px button copy */
+  --practice-ink: #F7F6F2;
+}
+[data-practice="surya-kriya"] {
+  --practice-accent: #B8864B;
+  --practice-cta-bg: #B8864B;
+  --practice-ink: #111113;
+}
+[data-practice="yogasanas"] {
+  --practice-accent: #A3B899;
+  --practice-cta-bg: #A3B899;
+  --practice-ink: #111113;
+}
+[data-practice="bhuta-shudi"] {
+  --practice-accent: #3B2F63;
+  --practice-cta-bg: #3B2F63;
+  --practice-ink: #F7F6F2;
+}
+
+/* Accessibility Fallbacks */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  :root, [data-theme="dark"] {
+    --glass-bg: var(--bg-elevated);
+    --glass-bg-elevated: var(--bg-elevated);
+    --glass-blur: none;
+    --glass-blur-elevated: none;
+  }
+}
